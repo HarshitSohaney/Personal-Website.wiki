@@ -1,15 +1,13 @@
 Welcome to the SpotifyWebsite wiki!
 
-#Frontend
-
-## August 25 - 31, 2022
+# Frontend
 
 * Created grid system for layout  
   > Orginally tried using bootstraps grid layout, but encountered various issues with indenting upon adding dynamic navbar. Hence had to abandon the approach and try a more direct grid layout through CSS
 * Added Spotify player on the right as a right sidebar. The original idea was to make it look like a music player (similar to Spotify's layout), but quickly removed the right sidebar to avoid clustering 
 
 
-#Backend
+# Backend
 
 * Action Items: (Last Updated Aug 28, 2022)
   1. Spotify API to recommend music for recruiters based on other recruiter choices
