@@ -6,8 +6,8 @@ Welcome to the SpotifyWebsite wiki!
 
 * Created grid system for layout  
   > Orginally tried using bootstraps grid layout, but encountered various issues with indenting upon adding dynamic navbar. Hence had to abandon the approach and try a more direct grid layout through CSS
-* Added Spotify player on the right as a right sidebar. The original idea was to make it look like a music player (similar to Spotify's layout), but quickly removed the right sidebar to avoid clustering 
-
+  > Update: bootstrap issues were resolved upon using an updated version of bootstrap
+* The original idea was to make it look like a music player (similar to Spotify's layout), but quickly removed the right sidebar to avoid clustering 
 
 # Backend
 
