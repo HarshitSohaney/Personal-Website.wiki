@@ -13,5 +13,5 @@ Welcome to the SpotifyWebsite wiki!
 
 * Action Items: (Last Updated Aug 28, 2022)
   1. Spotify API to recommend music for recruiters based on other recruiter choices
-  2. Either create a custom display based on recruiter company (will need to use some sort of database to store form information, possibly try php and sql), or us the API to create a playlist within spotify and display that directly 
+  2. Either create a custom display based on recruiter company (will need to use some sort of database to store form information, possibly try php and sql), or use the API to create a playlist within spotify and display that directly 
 
